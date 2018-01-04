@@ -1,8 +1,8 @@
-Welcome to the blog-collection wiki!
+# Welcome to the blog-collection wiki!
 
 Collect the blogs
 
-# 博客园
+## 博客园
 
 + [ITDragon龙](http://www.cnblogs.com/itdragon/ "ITDragon龙")
 
