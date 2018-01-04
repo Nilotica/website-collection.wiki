@@ -6,4 +6,4 @@ Collect the blogs
 
 [DOM哥](http://www.cnblogs.com/iovec "DOM哥")
 
-Tags:blogs
+Tags: blogs
