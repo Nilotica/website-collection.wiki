@@ -10,6 +10,10 @@ Collect the blogs
 
 + [槽神刘叫兽](http://www.cnblogs.com/fudax/ "槽神刘叫兽")
 
++ [纯洁的微笑](http://www.cnblogs.com/ityouknow "纯洁的微笑")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
+
++ [goodraincloud](http://blog.csdn.net/goodraincloud "goodraincloud")
