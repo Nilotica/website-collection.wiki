@@ -12,6 +12,8 @@ Collect the blogs
 
 + [纯洁的微笑](http://www.cnblogs.com/ityouknow "纯洁的微笑")
 
++ [Infaraway](http://www.cnblogs.com/infaraway/ "Infaraway")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
