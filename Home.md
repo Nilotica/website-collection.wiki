@@ -14,6 +14,8 @@ Collect the blogs
 
 + [Infaraway](http://www.cnblogs.com/infaraway/ "Infaraway")
 
++ [生命壹号](http://www.cnblogs.com/smyhvae/ "生命壹号")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
