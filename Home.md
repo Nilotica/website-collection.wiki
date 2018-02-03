@@ -18,6 +18,8 @@ Collect the blogs
 
 + [iBinary](http://www.cnblogs.com/iBinary/ "iBinary")
 
++ [一心一怿](http://www.cnblogs.com/ZXYloveFR/ "一心一怿")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
