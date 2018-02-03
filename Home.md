@@ -16,6 +16,8 @@ Collect the blogs
 
 + [生命壹号](http://www.cnblogs.com/smyhvae/ "生命壹号")
 
++ [iBinary](http://www.cnblogs.com/iBinary/ "iBinary")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
