@@ -20,6 +20,8 @@ Collect the blogs
 
 + [一心一怿](http://www.cnblogs.com/ZXYloveFR/ "一心一怿")
 
++ [程序猿小卡](http://www.cnblogs.com/chyingp/ "程序猿小卡")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
