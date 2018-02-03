@@ -2,6 +2,10 @@
 
 Collect the blogs
 
+## 独立博客
+
++ [马东东](http://www.madongdong.me/ "马东东")
+
 ## 博客园
 
 + [ITDragon龙](http://www.cnblogs.com/itdragon/ "ITDragon龙")
