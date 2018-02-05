@@ -26,6 +26,8 @@ Collect the blogs
 
 + [程序猿小卡](http://www.cnblogs.com/chyingp/ "程序猿小卡")
 
++ [夏天的森林](http://www.cnblogs.com/sharpxiajun/ "夏天的森林")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
