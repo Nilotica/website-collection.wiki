@@ -30,6 +30,8 @@ Collect the blogs
 
 + [削微寒](http://www.cnblogs.com/xueweihan/ "削微寒")
 
++ [Ryan.Miao](http://www.cnblogs.com/woshimrf/ "Ryan.Miao")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
