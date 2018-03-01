@@ -28,6 +28,8 @@ Collect the blogs
 
 + [夏天的森林](http://www.cnblogs.com/sharpxiajun/ "夏天的森林")
 
++ [削微寒](http://www.cnblogs.com/xueweihan/ "削微寒")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
