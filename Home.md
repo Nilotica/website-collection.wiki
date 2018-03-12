@@ -32,6 +32,8 @@ Collect the blogs
 
 + [Ryan.Miao](http://www.cnblogs.com/woshimrf/ "Ryan.Miao")
 
++ [一像素](http://www.cnblogs.com/onepixel "一像素")
+
 ## CSDN
 
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
