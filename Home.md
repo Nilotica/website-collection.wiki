@@ -4,11 +4,8 @@ Collect the blogs
 
 ## 独立博客
 
-+ [马东东](http://www.madongdong.me/ "马东东")
-
 + [aboysblog](https://www.aboysblog.com/ "aboysblog")
 
-+ [噼啪fun](http://www.pipafun.com/ "噼啪fun")
 
 ## 博客园
 
