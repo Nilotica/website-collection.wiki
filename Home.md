@@ -2,10 +2,6 @@
 
 Collect the blogs
 
-## 独立博客
-
-+ [aboysblog](https://www.aboysblog.com/ "aboysblog")
-
 
 ## 博客园
 
@@ -41,4 +37,4 @@ Collect the blogs
 
 + [goodraincloud](http://blog.csdn.net/goodraincloud "goodraincloud")
 
-+ [Snu77](https://snu77.blog.csdn.net/ "Snu77")
++ [Snu77](https://snu77.blog.csdn.net/ "Snu77") (人工智能)
