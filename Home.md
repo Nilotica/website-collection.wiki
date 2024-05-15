@@ -40,3 +40,5 @@ Collect the blogs
 + [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
 
 + [goodraincloud](http://blog.csdn.net/goodraincloud "goodraincloud")
+
++ [Snu77](https://snu77.blog.csdn.net/ "Snu77")
