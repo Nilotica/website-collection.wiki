@@ -33,8 +33,8 @@ Collect the blogs
 
 ## CSDN
 
-+ [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙")
++ [左潇龙](http://blog.csdn.net/zuoxiaolong8810 "左潇龙") (屌丝程序猿、鸡汤、Java、Spring)
 
-+ [goodraincloud](http://blog.csdn.net/goodraincloud "goodraincloud")
++ [goodraincloud](http://blog.csdn.net/goodraincloud "goodraincloud") (微服务、PHP)
 
-+ [Snu77](https://snu77.blog.csdn.net/ "Snu77") (人工智能)
++ [Snu77](https://snu77.blog.csdn.net/ "Snu77") (人工智能、YOLO、时间序列)
