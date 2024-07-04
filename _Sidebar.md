@@ -1,1 +1,1 @@
-# Welcome everyone!
+# Welcome to the blog-collection wiki!
