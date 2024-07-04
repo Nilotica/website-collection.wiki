@@ -1,16 +1,16 @@
 # 常见的一些AI应用
 
-+ [ChatGPT](https://chatgpt.com/ "ChatGPT")
++ ## [ChatGPT](https://chatgpt.com/ "ChatGPT")
 由OpenAI开发的人工智能语言模型。设计基于GPT-4架构，旨在理解和生成类似人类的文本。可以帮助你解答问题、提供信息、协助写作、进行翻译以及参与各种对话。
 
-+ [Kimi](https://kimi.moonshot.cn/ "KIMI")
++ ## [Kimi](https://kimi.moonshot.cn/ "KIMI")
 擅长中英文对话，能够阅读和理解各种文件，还能上网搜索信息来帮你解决问题，无论是日常咨询还是专业问题。
 
-+ [文心一言](https://yiyan.baidu.com/ "文心一言")
++ ## [文心一言](https://yiyan.baidu.com/ "文心一言")
 能够与人对话互动，回答问题，协助创作，高效便捷地帮助人们获取信息、知识和灵感。
 
-+ [deepseek](https://chat.deepseek.com/ "deepseek")
++ ## [deepseek](https://chat.deepseek.com/ "deepseek")
 一个由深度求索公司开发的智能助手。主要任务是帮助用户解答各种问题，无论是技术性的、知识性的还是创意性的。致力于提供准确、有用且富有创意的回答，以满足不同用户的需求。
 
-+ [通义千问](https://tongyi.aliyun.com/qianwen/ "通义千问")
++ ## [通义千问](https://tongyi.aliyun.com/qianwen/ "通义千问")
 来自阿里云的大规模语言模型，能够生成与给定词语相关的词表，回答问题、创作文字，还能表达观点、撰写代码。
