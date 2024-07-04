@@ -1,6 +1,6 @@
 # Welcome to the blog-collection wiki!
 
-Collect the blogs
+# Collect the blogs
 
 
 ## 博客园
