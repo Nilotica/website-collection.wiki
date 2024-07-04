@@ -1,5 +1,3 @@
-# Welcome to the blog-collection wiki!
-
 # Collect the blogs
 
 
