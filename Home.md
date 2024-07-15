@@ -1,4 +1,5 @@
 ## 目录
++ ### [AI相关网站](https://github.com/Nilotica/website-collection/wiki/AI%E7%9B%B8%E5%85%B3%E7%BD%91%E7%AB%99 "AI相关网站")
 
 + ### [AI应用](https://github.com/Nilotica/website-collection/wiki/AI%E5%BA%94%E7%94%A8 "AI应用")
 
