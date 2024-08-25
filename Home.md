@@ -8,3 +8,5 @@
 + ### [技术博客](https://github.com/Nilotica/website-collection/wiki/%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2 "技术博客")
 
 + ### [数学和编程学习资源](https://github.com/Nilotica/website-collection/wiki/%E6%95%B0%E5%AD%A6%E5%92%8C%E7%BC%96%E7%A8%8B%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90 "数学和编程学习资源")
+
++ ### [CTP](https://github.com/Nilotica/website-collection/wiki/CTP)
